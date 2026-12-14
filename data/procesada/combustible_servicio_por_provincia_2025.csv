@@ -1,0 +1,509 @@
+provincia,combustible,servicio,vehiculos
+Azuay,Diésel,Particular,24092
+Azuay,Diésel,Alquiler,7187
+Azuay,Diésel,Estado,688
+Azuay,Diésel,Otros,1
+Azuay,Gasolina,Particular,159094
+Azuay,Gasolina,Alquiler,4163
+Azuay,Gasolina,Estado,612
+Azuay,Gasolina,Otros,4
+Azuay,Híbrido,Particular,4277
+Azuay,Híbrido,Alquiler,1
+Azuay,Híbrido,Estado,1
+Azuay,Híbrido,Otros,1
+Azuay,Eléctrico,Particular,672
+Azuay,Eléctrico,Alquiler,4
+Azuay,Eléctrico,Estado,5
+Azuay,Eléctrico,Otros,0
+Azuay,Gas licuado de petróleo,Particular,6
+Azuay,Gas licuado de petróleo,Alquiler,0
+Azuay,Gas licuado de petróleo,Estado,0
+Azuay,Gas licuado de petróleo,Otros,0
+Azuay,Otro,Particular,19
+Azuay,Otro,Alquiler,0
+Azuay,Otro,Estado,1
+Azuay,Otro,Otros,0
+Bolívar,Diésel,Particular,5188
+Bolívar,Diésel,Alquiler,2319
+Bolívar,Diésel,Estado,223
+Bolívar,Diésel,Otros,0
+Bolívar,Gasolina,Particular,31373
+Bolívar,Gasolina,Alquiler,946
+Bolívar,Gasolina,Estado,125
+Bolívar,Gasolina,Otros,2
+Bolívar,Híbrido,Particular,144
+Bolívar,Híbrido,Alquiler,0
+Bolívar,Híbrido,Estado,0
+Bolívar,Híbrido,Otros,0
+Bolívar,Eléctrico,Particular,9
+Bolívar,Eléctrico,Alquiler,1
+Bolívar,Eléctrico,Estado,0
+Bolívar,Eléctrico,Otros,0
+Carchi,Diésel,Particular,3264
+Carchi,Diésel,Alquiler,3088
+Carchi,Diésel,Estado,105
+Carchi,Diésel,Otros,3
+Carchi,Gasolina,Particular,21518
+Carchi,Gasolina,Alquiler,951
+Carchi,Gasolina,Estado,64
+Carchi,Gasolina,Otros,0
+Carchi,Híbrido,Particular,227
+Carchi,Híbrido,Alquiler,2
+Carchi,Híbrido,Estado,0
+Carchi,Híbrido,Otros,0
+Carchi,Eléctrico,Particular,13
+Carchi,Eléctrico,Alquiler,0
+Carchi,Eléctrico,Estado,1
+Carchi,Eléctrico,Otros,0
+Carchi,Gas licuado de petróleo,Particular,1
+Carchi,Gas licuado de petróleo,Alquiler,0
+Carchi,Gas licuado de petróleo,Estado,0
+Carchi,Gas licuado de petróleo,Otros,0
+Cañar,Diésel,Particular,6065
+Cañar,Diésel,Alquiler,2645
+Cañar,Diésel,Estado,117
+Cañar,Diésel,Otros,0
+Cañar,Gasolina,Particular,45973
+Cañar,Gasolina,Alquiler,1238
+Cañar,Gasolina,Estado,86
+Cañar,Gasolina,Otros,3
+Cañar,Híbrido,Particular,512
+Cañar,Híbrido,Alquiler,0
+Cañar,Híbrido,Estado,0
+Cañar,Híbrido,Otros,0
+Cañar,Eléctrico,Particular,18
+Cañar,Eléctrico,Alquiler,1
+Cañar,Eléctrico,Estado,0
+Cañar,Eléctrico,Otros,0
+Chimborazo,Diésel,Particular,12352
+Chimborazo,Diésel,Alquiler,3866
+Chimborazo,Diésel,Estado,514
+Chimborazo,Diésel,Otros,1
+Chimborazo,Gasolina,Particular,74814
+Chimborazo,Gasolina,Alquiler,4442
+Chimborazo,Gasolina,Estado,1215
+Chimborazo,Gasolina,Otros,5
+Chimborazo,Híbrido,Particular,984
+Chimborazo,Híbrido,Alquiler,0
+Chimborazo,Híbrido,Estado,1
+Chimborazo,Híbrido,Otros,0
+Chimborazo,Eléctrico,Particular,208
+Chimborazo,Eléctrico,Alquiler,1
+Chimborazo,Eléctrico,Estado,9
+Chimborazo,Eléctrico,Otros,1
+Chimborazo,Gas licuado de petróleo,Particular,2
+Chimborazo,Gas licuado de petróleo,Alquiler,0
+Chimborazo,Gas licuado de petróleo,Estado,0
+Chimborazo,Gas licuado de petróleo,Otros,0
+Chimborazo,Otro,Particular,6
+Chimborazo,Otro,Alquiler,0
+Chimborazo,Otro,Estado,0
+Chimborazo,Otro,Otros,0
+Cotopaxi,Diésel,Particular,10312
+Cotopaxi,Diésel,Alquiler,5185
+Cotopaxi,Diésel,Estado,1474
+Cotopaxi,Diésel,Otros,0
+Cotopaxi,Gasolina,Particular,65356
+Cotopaxi,Gasolina,Alquiler,2793
+Cotopaxi,Gasolina,Estado,901
+Cotopaxi,Gasolina,Otros,1
+Cotopaxi,Híbrido,Particular,477
+Cotopaxi,Híbrido,Alquiler,0
+Cotopaxi,Híbrido,Estado,0
+Cotopaxi,Híbrido,Otros,0
+Cotopaxi,Eléctrico,Particular,42
+Cotopaxi,Eléctrico,Alquiler,1
+Cotopaxi,Eléctrico,Estado,1
+Cotopaxi,Eléctrico,Otros,0
+Cotopaxi,Gas licuado de petróleo,Particular,2
+Cotopaxi,Gas licuado de petróleo,Alquiler,0
+Cotopaxi,Gas licuado de petróleo,Estado,0
+Cotopaxi,Gas licuado de petróleo,Otros,0
+Cotopaxi,Otro,Particular,1
+Cotopaxi,Otro,Alquiler,0
+Cotopaxi,Otro,Estado,0
+Cotopaxi,Otro,Otros,0
+El Oro,Diésel,Particular,16619
+El Oro,Diésel,Alquiler,6457
+El Oro,Diésel,Estado,842
+El Oro,Diésel,Otros,3
+El Oro,Gasolina,Particular,130507
+El Oro,Gasolina,Alquiler,4625
+El Oro,Gasolina,Estado,828
+El Oro,Gasolina,Otros,7
+El Oro,Híbrido,Particular,749
+El Oro,Híbrido,Alquiler,0
+El Oro,Híbrido,Estado,2
+El Oro,Híbrido,Otros,0
+El Oro,Eléctrico,Particular,64
+El Oro,Eléctrico,Alquiler,1
+El Oro,Eléctrico,Estado,1
+El Oro,Eléctrico,Otros,0
+El Oro,Gas licuado de petróleo,Particular,2
+El Oro,Gas licuado de petróleo,Alquiler,0
+El Oro,Gas licuado de petróleo,Estado,0
+El Oro,Gas licuado de petróleo,Otros,0
+El Oro,Otro,Particular,2
+El Oro,Otro,Alquiler,0
+El Oro,Otro,Estado,1
+El Oro,Otro,Otros,0
+Esmeraldas,Diésel,Particular,4473
+Esmeraldas,Diésel,Alquiler,1764
+Esmeraldas,Diésel,Estado,48
+Esmeraldas,Diésel,Otros,1
+Esmeraldas,Gasolina,Particular,46364
+Esmeraldas,Gasolina,Alquiler,2831
+Esmeraldas,Gasolina,Estado,93
+Esmeraldas,Gasolina,Otros,2
+Esmeraldas,Híbrido,Particular,236
+Esmeraldas,Híbrido,Alquiler,0
+Esmeraldas,Híbrido,Estado,0
+Esmeraldas,Híbrido,Otros,0
+Esmeraldas,Eléctrico,Particular,15
+Esmeraldas,Eléctrico,Alquiler,0
+Esmeraldas,Eléctrico,Estado,1
+Esmeraldas,Eléctrico,Otros,0
+Esmeraldas,Gas licuado de petróleo,Particular,7
+Esmeraldas,Gas licuado de petróleo,Alquiler,2
+Esmeraldas,Gas licuado de petróleo,Estado,0
+Esmeraldas,Gas licuado de petróleo,Otros,0
+Galápagos,Diésel,Particular,416
+Galápagos,Diésel,Alquiler,293
+Galápagos,Diésel,Estado,42
+Galápagos,Diésel,Otros,1
+Galápagos,Gasolina,Particular,2896
+Galápagos,Gasolina,Alquiler,161
+Galápagos,Gasolina,Estado,49
+Galápagos,Gasolina,Otros,0
+Galápagos,Híbrido,Particular,17
+Galápagos,Híbrido,Alquiler,0
+Galápagos,Híbrido,Estado,6
+Galápagos,Híbrido,Otros,0
+Galápagos,Eléctrico,Particular,134
+Galápagos,Eléctrico,Alquiler,0
+Galápagos,Eléctrico,Estado,4
+Galápagos,Eléctrico,Otros,0
+Guayas,Diésel,Particular,59590
+Guayas,Diésel,Alquiler,21579
+Guayas,Diésel,Estado,2276
+Guayas,Diésel,Otros,51
+Guayas,Gasolina,Particular,643883
+Guayas,Gasolina,Alquiler,15865
+Guayas,Gasolina,Estado,1996
+Guayas,Gasolina,Otros,96
+Guayas,Híbrido,Particular,14372
+Guayas,Híbrido,Alquiler,2
+Guayas,Híbrido,Estado,4
+Guayas,Híbrido,Otros,5
+Guayas,Eléctrico,Particular,1844
+Guayas,Eléctrico,Alquiler,137
+Guayas,Eléctrico,Estado,11
+Guayas,Eléctrico,Otros,3
+Guayas,Gas licuado de petróleo,Particular,22
+Guayas,Gas licuado de petróleo,Alquiler,2
+Guayas,Gas licuado de petróleo,Estado,0
+Guayas,Gas licuado de petróleo,Otros,0
+Guayas,Otro,Particular,7
+Guayas,Otro,Alquiler,1
+Guayas,Otro,Estado,0
+Guayas,Otro,Otros,1
+Imbabura,Diésel,Particular,8006
+Imbabura,Diésel,Alquiler,4035
+Imbabura,Diésel,Estado,554
+Imbabura,Diésel,Otros,2
+Imbabura,Gasolina,Particular,67317
+Imbabura,Gasolina,Alquiler,2452
+Imbabura,Gasolina,Estado,389
+Imbabura,Gasolina,Otros,8
+Imbabura,Híbrido,Particular,1083
+Imbabura,Híbrido,Alquiler,0
+Imbabura,Híbrido,Estado,1
+Imbabura,Híbrido,Otros,0
+Imbabura,Eléctrico,Particular,152
+Imbabura,Eléctrico,Alquiler,1
+Imbabura,Eléctrico,Estado,3
+Imbabura,Eléctrico,Otros,0
+Imbabura,Gas licuado de petróleo,Particular,2
+Imbabura,Gas licuado de petróleo,Alquiler,0
+Imbabura,Gas licuado de petróleo,Estado,0
+Imbabura,Gas licuado de petróleo,Otros,0
+Imbabura,Otro,Particular,12
+Imbabura,Otro,Alquiler,0
+Imbabura,Otro,Estado,0
+Imbabura,Otro,Otros,0
+Loja,Diésel,Particular,11058
+Loja,Diésel,Alquiler,3409
+Loja,Diésel,Estado,389
+Loja,Diésel,Otros,5
+Loja,Gasolina,Particular,66226
+Loja,Gasolina,Alquiler,2124
+Loja,Gasolina,Estado,442
+Loja,Gasolina,Otros,0
+Loja,Híbrido,Particular,754
+Loja,Híbrido,Alquiler,1
+Loja,Híbrido,Estado,1
+Loja,Híbrido,Otros,0
+Loja,Eléctrico,Particular,84
+Loja,Eléctrico,Alquiler,37
+Loja,Eléctrico,Estado,0
+Loja,Eléctrico,Otros,0
+Loja,Otro,Particular,1
+Loja,Otro,Alquiler,0
+Loja,Otro,Estado,0
+Loja,Otro,Otros,0
+Los Ríos,Diésel,Particular,10930
+Los Ríos,Diésel,Alquiler,4924
+Los Ríos,Diésel,Estado,161
+Los Ríos,Diésel,Otros,3
+Los Ríos,Gasolina,Particular,155652
+Los Ríos,Gasolina,Alquiler,2942
+Los Ríos,Gasolina,Estado,258
+Los Ríos,Gasolina,Otros,5
+Los Ríos,Híbrido,Particular,490
+Los Ríos,Híbrido,Alquiler,1
+Los Ríos,Híbrido,Estado,0
+Los Ríos,Híbrido,Otros,0
+Los Ríos,Eléctrico,Particular,38
+Los Ríos,Eléctrico,Alquiler,2
+Los Ríos,Eléctrico,Estado,1
+Los Ríos,Eléctrico,Otros,0
+Los Ríos,Gas licuado de petróleo,Particular,4
+Los Ríos,Gas licuado de petróleo,Alquiler,1
+Los Ríos,Gas licuado de petróleo,Estado,0
+Los Ríos,Gas licuado de petróleo,Otros,0
+Los Ríos,Otro,Particular,1
+Los Ríos,Otro,Alquiler,0
+Los Ríos,Otro,Estado,1
+Los Ríos,Otro,Otros,0
+Manabí,Diésel,Particular,22534
+Manabí,Diésel,Alquiler,8517
+Manabí,Diésel,Estado,569
+Manabí,Diésel,Otros,15
+Manabí,Gasolina,Particular,283985
+Manabí,Gasolina,Alquiler,8838
+Manabí,Gasolina,Estado,736
+Manabí,Gasolina,Otros,4
+Manabí,Híbrido,Particular,2226
+Manabí,Híbrido,Alquiler,0
+Manabí,Híbrido,Estado,0
+Manabí,Híbrido,Otros,0
+Manabí,Eléctrico,Particular,417
+Manabí,Eléctrico,Alquiler,3
+Manabí,Eléctrico,Estado,0
+Manabí,Eléctrico,Otros,0
+Manabí,Gas licuado de petróleo,Particular,8
+Manabí,Gas licuado de petróleo,Alquiler,2
+Manabí,Gas licuado de petróleo,Estado,0
+Manabí,Gas licuado de petróleo,Otros,0
+Manabí,Otro,Particular,8
+Manabí,Otro,Alquiler,0
+Manabí,Otro,Estado,0
+Manabí,Otro,Otros,0
+Morona Santiago,Diésel,Particular,2872
+Morona Santiago,Diésel,Alquiler,1088
+Morona Santiago,Diésel,Estado,209
+Morona Santiago,Diésel,Otros,0
+Morona Santiago,Gasolina,Particular,15687
+Morona Santiago,Gasolina,Alquiler,489
+Morona Santiago,Gasolina,Estado,155
+Morona Santiago,Gasolina,Otros,0
+Morona Santiago,Híbrido,Particular,90
+Morona Santiago,Híbrido,Alquiler,0
+Morona Santiago,Híbrido,Estado,0
+Morona Santiago,Híbrido,Otros,0
+Morona Santiago,Eléctrico,Particular,1
+Morona Santiago,Eléctrico,Alquiler,0
+Morona Santiago,Eléctrico,Estado,0
+Morona Santiago,Eléctrico,Otros,0
+Morona Santiago,Gas licuado de petróleo,Particular,0
+Morona Santiago,Gas licuado de petróleo,Alquiler,1
+Morona Santiago,Gas licuado de petróleo,Estado,0
+Morona Santiago,Gas licuado de petróleo,Otros,0
+Napo,Diésel,Particular,1478
+Napo,Diésel,Alquiler,860
+Napo,Diésel,Estado,174
+Napo,Diésel,Otros,0
+Napo,Gasolina,Particular,12057
+Napo,Gasolina,Alquiler,354
+Napo,Gasolina,Estado,92
+Napo,Gasolina,Otros,0
+Napo,Híbrido,Particular,68
+Napo,Híbrido,Alquiler,0
+Napo,Híbrido,Estado,0
+Napo,Híbrido,Otros,0
+Napo,Eléctrico,Particular,5
+Napo,Eléctrico,Alquiler,0
+Napo,Eléctrico,Estado,0
+Napo,Eléctrico,Otros,0
+Napo,Gas licuado de petróleo,Particular,1
+Napo,Gas licuado de petróleo,Alquiler,0
+Napo,Gas licuado de petróleo,Estado,0
+Napo,Gas licuado de petróleo,Otros,0
+Orellana,Diésel,Particular,3543
+Orellana,Diésel,Alquiler,1939
+Orellana,Diésel,Estado,175
+Orellana,Diésel,Otros,0
+Orellana,Gasolina,Particular,28510
+Orellana,Gasolina,Alquiler,737
+Orellana,Gasolina,Estado,147
+Orellana,Gasolina,Otros,1
+Orellana,Híbrido,Particular,60
+Orellana,Híbrido,Alquiler,0
+Orellana,Híbrido,Estado,1
+Orellana,Híbrido,Otros,0
+Orellana,Eléctrico,Particular,5
+Orellana,Eléctrico,Alquiler,0
+Orellana,Eléctrico,Estado,0
+Orellana,Eléctrico,Otros,0
+Orellana,Gas licuado de petróleo,Particular,1
+Orellana,Gas licuado de petróleo,Alquiler,0
+Orellana,Gas licuado de petróleo,Estado,0
+Orellana,Gas licuado de petróleo,Otros,0
+Pastaza,Diésel,Particular,2039
+Pastaza,Diésel,Alquiler,853
+Pastaza,Diésel,Estado,326
+Pastaza,Diésel,Otros,1
+Pastaza,Gasolina,Particular,15273
+Pastaza,Gasolina,Alquiler,458
+Pastaza,Gasolina,Estado,173
+Pastaza,Gasolina,Otros,0
+Pastaza,Híbrido,Particular,197
+Pastaza,Híbrido,Alquiler,0
+Pastaza,Híbrido,Estado,1
+Pastaza,Híbrido,Otros,0
+Pastaza,Eléctrico,Particular,9
+Pastaza,Eléctrico,Alquiler,0
+Pastaza,Eléctrico,Estado,0
+Pastaza,Eléctrico,Otros,0
+Pichincha,Diésel,Particular,70614
+Pichincha,Diésel,Alquiler,25277
+Pichincha,Diésel,Estado,4030
+Pichincha,Diésel,Otros,91
+Pichincha,Gasolina,Particular,531121
+Pichincha,Gasolina,Alquiler,21382
+Pichincha,Gasolina,Estado,4158
+Pichincha,Gasolina,Otros,789
+Pichincha,Híbrido,Particular,25252
+Pichincha,Híbrido,Alquiler,9
+Pichincha,Híbrido,Estado,27
+Pichincha,Híbrido,Otros,38
+Pichincha,Eléctrico,Particular,6741
+Pichincha,Eléctrico,Alquiler,35
+Pichincha,Eléctrico,Estado,75
+Pichincha,Eléctrico,Otros,26
+Pichincha,Gas licuado de petróleo,Particular,33
+Pichincha,Gas licuado de petróleo,Alquiler,3
+Pichincha,Gas licuado de petróleo,Estado,1
+Pichincha,Gas licuado de petróleo,Otros,0
+Pichincha,Otro,Particular,104
+Pichincha,Otro,Alquiler,1
+Pichincha,Otro,Estado,0
+Pichincha,Otro,Otros,0
+Santa Elena,Diésel,Particular,2467
+Santa Elena,Diésel,Alquiler,1960
+Santa Elena,Diésel,Estado,53
+Santa Elena,Diésel,Otros,1
+Santa Elena,Gasolina,Particular,32949
+Santa Elena,Gasolina,Alquiler,2669
+Santa Elena,Gasolina,Estado,54
+Santa Elena,Gasolina,Otros,1
+Santa Elena,Híbrido,Particular,362
+Santa Elena,Híbrido,Alquiler,0
+Santa Elena,Híbrido,Estado,0
+Santa Elena,Híbrido,Otros,0
+Santa Elena,Eléctrico,Particular,24
+Santa Elena,Eléctrico,Alquiler,0
+Santa Elena,Eléctrico,Estado,0
+Santa Elena,Eléctrico,Otros,0
+Santa Elena,Gas licuado de petróleo,Particular,1
+Santa Elena,Gas licuado de petróleo,Alquiler,0
+Santa Elena,Gas licuado de petróleo,Estado,0
+Santa Elena,Gas licuado de petróleo,Otros,0
+Santo Domingo de los Tsáchilas,Diésel,Particular,10305
+Santo Domingo de los Tsáchilas,Diésel,Alquiler,4769
+Santo Domingo de los Tsáchilas,Diésel,Estado,209
+Santo Domingo de los Tsáchilas,Diésel,Otros,5
+Santo Domingo de los Tsáchilas,Gasolina,Particular,97596
+Santo Domingo de los Tsáchilas,Gasolina,Alquiler,3308
+Santo Domingo de los Tsáchilas,Gasolina,Estado,179
+Santo Domingo de los Tsáchilas,Gasolina,Otros,5
+Santo Domingo de los Tsáchilas,Híbrido,Particular,627
+Santo Domingo de los Tsáchilas,Híbrido,Alquiler,0
+Santo Domingo de los Tsáchilas,Híbrido,Estado,2
+Santo Domingo de los Tsáchilas,Híbrido,Otros,0
+Santo Domingo de los Tsáchilas,Eléctrico,Particular,50
+Santo Domingo de los Tsáchilas,Eléctrico,Alquiler,4
+Santo Domingo de los Tsáchilas,Eléctrico,Estado,0
+Santo Domingo de los Tsáchilas,Eléctrico,Otros,0
+Santo Domingo de los Tsáchilas,Gas licuado de petróleo,Particular,6
+Santo Domingo de los Tsáchilas,Gas licuado de petróleo,Alquiler,0
+Santo Domingo de los Tsáchilas,Gas licuado de petróleo,Estado,0
+Santo Domingo de los Tsáchilas,Gas licuado de petróleo,Otros,0
+Santo Domingo de los Tsáchilas,Otro,Particular,1
+Santo Domingo de los Tsáchilas,Otro,Alquiler,0
+Santo Domingo de los Tsáchilas,Otro,Estado,0
+Santo Domingo de los Tsáchilas,Otro,Otros,0
+Sucumbíos,Diésel,Particular,5161
+Sucumbíos,Diésel,Alquiler,2730
+Sucumbíos,Diésel,Estado,591
+Sucumbíos,Diésel,Otros,3
+Sucumbíos,Gasolina,Particular,41103
+Sucumbíos,Gasolina,Alquiler,871
+Sucumbíos,Gasolina,Estado,259
+Sucumbíos,Gasolina,Otros,0
+Sucumbíos,Híbrido,Particular,118
+Sucumbíos,Híbrido,Alquiler,0
+Sucumbíos,Híbrido,Estado,4
+Sucumbíos,Híbrido,Otros,0
+Sucumbíos,Eléctrico,Particular,8
+Sucumbíos,Eléctrico,Alquiler,0
+Sucumbíos,Eléctrico,Estado,0
+Sucumbíos,Eléctrico,Otros,0
+Sucumbíos,Gas licuado de petróleo,Particular,2
+Sucumbíos,Gas licuado de petróleo,Alquiler,0
+Sucumbíos,Gas licuado de petróleo,Estado,0
+Sucumbíos,Gas licuado de petróleo,Otros,0
+Tungurahua,Diésel,Particular,15938
+Tungurahua,Diésel,Alquiler,7017
+Tungurahua,Diésel,Estado,358
+Tungurahua,Diésel,Otros,1
+Tungurahua,Gasolina,Particular,105242
+Tungurahua,Gasolina,Alquiler,3858
+Tungurahua,Gasolina,Estado,420
+Tungurahua,Gasolina,Otros,1
+Tungurahua,Híbrido,Particular,2243
+Tungurahua,Híbrido,Alquiler,1
+Tungurahua,Híbrido,Estado,30
+Tungurahua,Híbrido,Otros,0
+Tungurahua,Eléctrico,Particular,214
+Tungurahua,Eléctrico,Alquiler,1
+Tungurahua,Eléctrico,Estado,0
+Tungurahua,Eléctrico,Otros,0
+Tungurahua,Gas licuado de petróleo,Particular,4
+Tungurahua,Gas licuado de petróleo,Alquiler,0
+Tungurahua,Gas licuado de petróleo,Estado,0
+Tungurahua,Gas licuado de petróleo,Otros,0
+Tungurahua,Otro,Particular,2
+Tungurahua,Otro,Alquiler,0
+Tungurahua,Otro,Estado,0
+Tungurahua,Otro,Otros,0
+Zamora Chinchipe,Diésel,Particular,4933
+Zamora Chinchipe,Diésel,Alquiler,1837
+Zamora Chinchipe,Diésel,Estado,179
+Zamora Chinchipe,Diésel,Otros,1
+Zamora Chinchipe,Gasolina,Particular,15715
+Zamora Chinchipe,Gasolina,Alquiler,560
+Zamora Chinchipe,Gasolina,Estado,161
+Zamora Chinchipe,Gasolina,Otros,0
+Zamora Chinchipe,Híbrido,Particular,118
+Zamora Chinchipe,Híbrido,Alquiler,1
+Zamora Chinchipe,Híbrido,Estado,0
+Zamora Chinchipe,Híbrido,Otros,0
+Zamora Chinchipe,Eléctrico,Particular,3
+Zamora Chinchipe,Eléctrico,Alquiler,0
+Zamora Chinchipe,Eléctrico,Estado,0
+Zamora Chinchipe,Eléctrico,Otros,0
+Zamora Chinchipe,Otro,Particular,1
+Zamora Chinchipe,Otro,Alquiler,0
+Zamora Chinchipe,Otro,Estado,0
+Zamora Chinchipe,Otro,Otros,0

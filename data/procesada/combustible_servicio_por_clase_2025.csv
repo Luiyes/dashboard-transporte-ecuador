@@ -1,0 +1,209 @@
+clase,combustible,servicio,vehiculos
+Autobús,Diésel,Particular,2299
+Autobús,Diésel,Alquiler,26263
+Autobús,Diésel,Estado,970
+Autobús,Diésel,Otros,6
+Autobús,Gasolina,Particular,32
+Autobús,Gasolina,Alquiler,17
+Autobús,Gasolina,Estado,15
+Autobús,Gasolina,Otros,1
+Autobús,Eléctrico,Particular,17
+Autobús,Eléctrico,Alquiler,28
+Autobús,Eléctrico,Estado,34
+Autobús,Eléctrico,Otros,0
+Autobús,Gas licuado de petróleo,Particular,0
+Autobús,Gas licuado de petróleo,Alquiler,1
+Autobús,Gas licuado de petróleo,Estado,0
+Autobús,Gas licuado de petróleo,Otros,0
+Automóvil,Diésel,Particular,4967
+Automóvil,Diésel,Alquiler,399
+Automóvil,Diésel,Estado,4
+Automóvil,Diésel,Otros,38
+Automóvil,Gasolina,Particular,734135
+Automóvil,Gasolina,Alquiler,72974
+Automóvil,Gasolina,Estado,1286
+Automóvil,Gasolina,Otros,121
+Automóvil,Híbrido,Particular,14842
+Automóvil,Híbrido,Alquiler,7
+Automóvil,Híbrido,Estado,35
+Automóvil,Híbrido,Otros,6
+Automóvil,Eléctrico,Particular,2284
+Automóvil,Eléctrico,Alquiler,140
+Automóvil,Eléctrico,Estado,5
+Automóvil,Eléctrico,Otros,2
+Automóvil,Gas licuado de petróleo,Particular,41
+Automóvil,Gas licuado de petróleo,Alquiler,5
+Automóvil,Gas licuado de petróleo,Estado,0
+Automóvil,Gas licuado de petróleo,Otros,0
+Automóvil,Otro,Particular,49
+Automóvil,Otro,Alquiler,2
+Automóvil,Otro,Estado,0
+Automóvil,Otro,Otros,0
+Camioneta,Diésel,Particular,171715
+Camioneta,Diésel,Alquiler,14044
+Camioneta,Diésel,Estado,7610
+Camioneta,Diésel,Otros,58
+Camioneta,Gasolina,Particular,305464
+Camioneta,Gasolina,Alquiler,7130
+Camioneta,Gasolina,Estado,2882
+Camioneta,Gasolina,Otros,53
+Camioneta,Híbrido,Particular,2354
+Camioneta,Híbrido,Alquiler,3
+Camioneta,Híbrido,Estado,1
+Camioneta,Híbrido,Otros,1
+Camioneta,Eléctrico,Particular,244
+Camioneta,Eléctrico,Alquiler,5
+Camioneta,Eléctrico,Estado,27
+Camioneta,Eléctrico,Otros,5
+Camioneta,Gas licuado de petróleo,Particular,18
+Camioneta,Gas licuado de petróleo,Alquiler,1
+Camioneta,Gas licuado de petróleo,Estado,1
+Camioneta,Gas licuado de petróleo,Otros,0
+Camioneta,Otro,Particular,3
+Camioneta,Otro,Alquiler,0
+Camioneta,Otro,Estado,0
+Camioneta,Otro,Otros,1
+Camión,Diésel,Particular,89376
+Camión,Diésel,Alquiler,47209
+Camión,Diésel,Estado,1984
+Camión,Diésel,Otros,10
+Camión,Gasolina,Particular,2562
+Camión,Gasolina,Alquiler,146
+Camión,Gasolina,Estado,45
+Camión,Gasolina,Otros,1
+Camión,Híbrido,Particular,1
+Camión,Híbrido,Alquiler,0
+Camión,Híbrido,Estado,0
+Camión,Híbrido,Otros,0
+Camión,Eléctrico,Particular,23
+Camión,Eléctrico,Alquiler,13
+Camión,Eléctrico,Estado,1
+Camión,Eléctrico,Otros,1
+Camión,Gas licuado de petróleo,Particular,2
+Camión,Gas licuado de petróleo,Alquiler,2
+Camión,Gas licuado de petróleo,Estado,0
+Camión,Gas licuado de petróleo,Otros,0
+Camión,Otro,Particular,7
+Camión,Otro,Alquiler,0
+Camión,Otro,Estado,0
+Camión,Otro,Otros,0
+Furgoneta,Diésel,Particular,16519
+Furgoneta,Diésel,Alquiler,10580
+Furgoneta,Diésel,Estado,261
+Furgoneta,Diésel,Otros,15
+Furgoneta,Gasolina,Particular,35400
+Furgoneta,Gasolina,Alquiler,101
+Furgoneta,Gasolina,Estado,92
+Furgoneta,Gasolina,Otros,10
+Furgoneta,Híbrido,Particular,1
+Furgoneta,Híbrido,Alquiler,0
+Furgoneta,Híbrido,Estado,0
+Furgoneta,Híbrido,Otros,0
+Furgoneta,Eléctrico,Particular,39
+Furgoneta,Eléctrico,Alquiler,0
+Furgoneta,Eléctrico,Estado,12
+Furgoneta,Eléctrico,Otros,0
+Furgoneta,Gas licuado de petróleo,Particular,1
+Furgoneta,Gas licuado de petróleo,Alquiler,0
+Furgoneta,Gas licuado de petróleo,Estado,0
+Furgoneta,Gas licuado de petróleo,Otros,0
+Furgoneta,Otro,Particular,6
+Furgoneta,Otro,Alquiler,0
+Furgoneta,Otro,Estado,0
+Furgoneta,Otro,Otros,0
+Motocicleta,Diésel,Particular,63
+Motocicleta,Diésel,Alquiler,2
+Motocicleta,Diésel,Estado,1
+Motocicleta,Diésel,Otros,1
+Motocicleta,Gasolina,Particular,1015414
+Motocicleta,Gasolina,Alquiler,6266
+Motocicleta,Gasolina,Estado,5600
+Motocicleta,Gasolina,Otros,32
+Motocicleta,Híbrido,Particular,2
+Motocicleta,Híbrido,Alquiler,1
+Motocicleta,Híbrido,Estado,0
+Motocicleta,Híbrido,Otros,0
+Motocicleta,Eléctrico,Particular,110
+Motocicleta,Eléctrico,Alquiler,1
+Motocicleta,Eléctrico,Estado,1
+Motocicleta,Eléctrico,Otros,2
+Motocicleta,Gas licuado de petróleo,Particular,16
+Motocicleta,Gas licuado de petróleo,Alquiler,2
+Motocicleta,Gas licuado de petróleo,Estado,0
+Motocicleta,Gas licuado de petróleo,Otros,0
+Motocicleta,Otro,Particular,53
+Motocicleta,Otro,Alquiler,0
+Motocicleta,Otro,Estado,2
+Motocicleta,Otro,Otros,0
+SUV,Diésel,Particular,13115
+SUV,Diésel,Alquiler,10
+SUV,Diésel,Estado,79
+SUV,Diésel,Otros,19
+SUV,Gasolina,Particular,595556
+SUV,Gasolina,Alquiler,2353
+SUV,Gasolina,Estado,3488
+SUV,Gasolina,Otros,712
+SUV,Híbrido,Particular,38135
+SUV,Híbrido,Alquiler,6
+SUV,Híbrido,Estado,45
+SUV,Híbrido,Otros,37
+SUV,Eléctrico,Particular,8013
+SUV,Eléctrico,Alquiler,39
+SUV,Eléctrico,Estado,32
+SUV,Eléctrico,Otros,20
+SUV,Gas licuado de petróleo,Particular,26
+SUV,Gas licuado de petróleo,Alquiler,0
+SUV,Gas licuado de petróleo,Estado,0
+SUV,Gas licuado de petróleo,Otros,0
+SUV,Otro,Particular,47
+SUV,Otro,Alquiler,0
+SUV,Otro,Estado,1
+SUV,Otro,Otros,0
+Tanquero,Diésel,Particular,1242
+Tanquero,Diésel,Alquiler,1660
+Tanquero,Diésel,Estado,359
+Tanquero,Diésel,Otros,2
+Tanquero,Gasolina,Particular,22
+Tanquero,Gasolina,Alquiler,8
+Tanquero,Gasolina,Estado,9
+Tanquero,Gasolina,Otros,0
+Tráiler,Diésel,Particular,3030
+Tráiler,Diésel,Alquiler,15372
+Tráiler,Diésel,Estado,203
+Tráiler,Diésel,Otros,1
+Tráiler,Gasolina,Particular,16
+Tráiler,Gasolina,Alquiler,24
+Tráiler,Gasolina,Estado,2
+Tráiler,Gasolina,Otros,1
+Tráiler,Híbrido,Particular,0
+Tráiler,Híbrido,Alquiler,1
+Tráiler,Híbrido,Estado,0
+Tráiler,Híbrido,Otros,0
+Volqueta,Diésel,Particular,6737
+Volqueta,Diésel,Alquiler,6360
+Volqueta,Diésel,Estado,1292
+Volqueta,Diésel,Otros,4
+Volqueta,Gasolina,Particular,71
+Volqueta,Gasolina,Alquiler,30
+Volqueta,Gasolina,Estado,4
+Volqueta,Gasolina,Otros,0
+Volqueta,Eléctrico,Particular,1
+Volqueta,Eléctrico,Alquiler,3
+Volqueta,Eléctrico,Estado,0
+Volqueta,Eléctrico,Otros,0
+Otra Clase,Diésel,Particular,5186
+Otra Clase,Diésel,Alquiler,1699
+Otra Clase,Diésel,Estado,1543
+Otra Clase,Diésel,Otros,35
+Otra Clase,Gasolina,Particular,1539
+Otra Clase,Gasolina,Alquiler,8
+Otra Clase,Gasolina,Estado,169
+Otra Clase,Gasolina,Otros,3
+Otra Clase,Híbrido,Particular,348
+Otra Clase,Híbrido,Alquiler,0
+Otra Clase,Híbrido,Estado,0
+Otra Clase,Híbrido,Otros,0
+Otra Clase,Eléctrico,Particular,39
+Otra Clase,Eléctrico,Alquiler,0
+Otra Clase,Eléctrico,Estado,0
+Otra Clase,Eléctrico,Otros,0

@@ -1,0 +1,13 @@
+cuadro,celda,campo,original,normalizado,motivo
+1,X3,anio,2021(d),2022,"Entre 2021 y 2023; total 2.880.910 confirmado en metodología, tabla 10"
+2,F3,servicio,Otros1,Otros,Eliminar el marcador de nota 1 del servicio Otros
+4,F3,servicio,Otros1,Otros,Eliminar el marcador de nota 1 del servicio Otros
+4,A11,clase,Suv,SUV,Unificar la grafía de la clase SUV
+16,G3,servicio,Otros1,Otros,Eliminar el marcador de nota 1 del servicio Otros
+17,G3,servicio,Otros1,Otros,Eliminar el marcador de nota 1 del servicio Otros
+17,A44,clase,Suv,SUV,Unificar la grafía de la clase SUV
+17,A45,clase,Suv,SUV,Unificar la grafía de la clase SUV
+17,A46,clase,Suv,SUV,Unificar la grafía de la clase SUV
+17,A47,clase,Suv,SUV,Unificar la grafía de la clase SUV
+17,A48,clase,Suv,SUV,Unificar la grafía de la clase SUV
+17,A49,clase,Suv,SUV,Unificar la grafía de la clase SUV

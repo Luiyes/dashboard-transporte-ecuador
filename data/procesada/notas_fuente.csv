@@ -1,0 +1,36 @@
+cuadro,celda,texto
+1,A30,Elaboración: Instituto Nacional de Estadística y Censos - INEC
+1,A31,"Fuente: Agencia Nacional de Tránsito - ANT, 2025"
+1,A33,Nota 1: La provincia hace referencia al lugar de residencia del propietario del vehículo
+1,A34,"Nota 2: Los datos del año 2016, son datos actualizados resultado del trabajo conjunto entre la  ANT y el INEC, para realizar un ejercicio estadístico de armonización de la serie histórica de vehículos matriculados para garantizar la continuidad de los datos."
+1,A35,"Nota 3: El INEC actualizó los datos de las provincias de Esmeraldas y Santo Domingo de los Tsáchilas del año 2017, en función de la DPA del cantón la Concordia."
+1,A36,"Nota 4: En el año 2019, la fuente de información (ANT), registró un incremento en el número vehículos dados de baja, así como menos vehículos que renovaron matrícula en el año de estudio."
+1,A37,"Nota 5: La fuente de información (ANT),  actualizó la cifra de vehículos matriculados del año 2023."
+1,A39,Datos provisionales (p): 2025*
+1,A40,Datos semidefinitivos (sd): 2024-2023
+1,A41,Datos definitivos (d): 2022 y anteriores.
+2,A30,Elaboración: Instituto Nacional de Estadística y Censos - INEC
+2,A31,"Fuente: Agencia Nacional de Tránsito - ANT, 2025"
+2,A33,"Nota 1: La categoría otros incluye vehículos de servicio diplomático, organismos internacionales y agrícolas."
+2,A34,Datos provisionales (p): 2025
+4,A17,Elaboración: Instituto Nacional de Estadística y Censos - INEC
+4,A18,"Fuente: Agencia Nacional de Tránsito - ANT, 2025"
+4,A20,"Nota 1: La categoría otros incluye vehículos de servicio diplomático, organismos internacionales y agrícolas."
+4,A21,Datos provisionales (p): 2025
+7,A30,Elaboración: Instituto Nacional de Estadística y Censos - INEC
+7,A31,"Fuente: Agencia Nacional de Tránsito - ANT, 2025"
+7,A33,Datos provisionales (p): 2025
+16,A138,Elaboración: Instituto Nacional de Estadística y Censos - INEC
+16,A139,"Fuente: Agencia Nacional de Tránsito - ANT, 2025"
+16,A141,"Nota 1: La categoría otros servicios incluye vehículos de servicio diplomático, organismos internacionales y agrícolas."
+16,A142,Nota 2: La categoría otros combustibles hace referencia a vehículos que no se registró el tipo de combustible.
+16,A143,Datos provisionales (p): 2025
+17,A63,Elaboración: Instituto Nacional de Estadística y Censos - INEC
+17,A64,"Fuente: Agencia Nacional de Tránsito - ANT, 2025"
+17,A66,"Nota 1: La categoría otros servicios incluye vehículos de servicio diplomático, organismos internacionales y agrícolas."
+17,A67,Nota 2: La categoría otros combustibles hace referencia a vehículos que no se registró el tipo de combustible.
+17,A68,Datos provisionales (p): 2025
+18,A29,Elaboración: Instituto Nacional de Estadística y Censos - INEC
+18,A30,"Fuente: Agencia Nacional de Tránsito - ANT, 2025"
+18,A31,Proyecciones de población de la República del Ecuador - INEC 2025.
+18,A33,Datos provisionales (p): 2025

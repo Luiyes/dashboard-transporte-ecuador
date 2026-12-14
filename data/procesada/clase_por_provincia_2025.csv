@@ -1,0 +1,265 @@
+provincia,clase,vehiculos
+Azuay,Automóvil,52838
+Azuay,Autobús,1810
+Azuay,Camión,8334
+Azuay,Camioneta,39511
+Azuay,Furgoneta,3362
+Azuay,SUV,54806
+Azuay,Motocicleta,37405
+Azuay,Tanquero,204
+Azuay,Tráiler,838
+Azuay,Volqueta,1045
+Azuay,Otra Clase,675
+Bolívar,Automóvil,8102
+Bolívar,Autobús,531
+Bolívar,Camión,3229
+Bolívar,Camioneta,8391
+Bolívar,Furgoneta,326
+Bolívar,SUV,4733
+Bolívar,Motocicleta,14461
+Bolívar,Tanquero,33
+Bolívar,Tráiler,122
+Bolívar,Volqueta,280
+Bolívar,Otra Clase,122
+Carchi,Automóvil,9126
+Carchi,Autobús,388
+Carchi,Camión,2597
+Carchi,Camioneta,6188
+Carchi,Furgoneta,367
+Carchi,SUV,5794
+Carchi,Motocicleta,3951
+Carchi,Tanquero,40
+Carchi,Tráiler,596
+Carchi,Volqueta,119
+Carchi,Otra Clase,71
+Cañar,Automóvil,13446
+Cañar,Autobús,605
+Cañar,Camión,2884
+Cañar,Camioneta,12292
+Cañar,Furgoneta,788
+Cañar,SUV,9901
+Cañar,Motocicleta,15849
+Cañar,Tanquero,73
+Cañar,Tráiler,354
+Cañar,Volqueta,302
+Cañar,Otra Clase,164
+Chimborazo,Automóvil,32956
+Chimborazo,Autobús,1217
+Chimborazo,Camión,6814
+Chimborazo,Camioneta,21687
+Chimborazo,Furgoneta,1646
+Chimborazo,SUV,19117
+Chimborazo,Motocicleta,13682
+Chimborazo,Tanquero,101
+Chimborazo,Tráiler,397
+Chimborazo,Volqueta,516
+Chimborazo,Otra Clase,288
+Cotopaxi,Automóvil,21399
+Cotopaxi,Autobús,1448
+Cotopaxi,Camión,6814
+Cotopaxi,Camioneta,20682
+Cotopaxi,Furgoneta,1383
+Cotopaxi,SUV,14935
+Cotopaxi,Motocicleta,18171
+Cotopaxi,Tanquero,136
+Cotopaxi,Tráiler,833
+Cotopaxi,Volqueta,460
+Cotopaxi,Otra Clase,285
+El Oro,Automóvil,28805
+El Oro,Autobús,1041
+El Oro,Camión,7227
+El Oro,Camioneta,25556
+El Oro,Furgoneta,1889
+El Oro,SUV,24948
+El Oro,Motocicleta,68548
+El Oro,Tanquero,110
+El Oro,Tráiler,940
+El Oro,Volqueta,1110
+El Oro,Otra Clase,536
+Esmeraldas,Automóvil,9848
+Esmeraldas,Autobús,413
+Esmeraldas,Camión,1908
+Esmeraldas,Camioneta,8896
+Esmeraldas,Furgoneta,773
+Esmeraldas,SUV,7704
+Esmeraldas,Motocicleta,25754
+Esmeraldas,Tanquero,43
+Esmeraldas,Tráiler,114
+Esmeraldas,Volqueta,274
+Esmeraldas,Otra Clase,110
+Galápagos,Automóvil,292
+Galápagos,Autobús,81
+Galápagos,Camión,181
+Galápagos,Camioneta,884
+Galápagos,Furgoneta,49
+Galápagos,SUV,392
+Galápagos,Motocicleta,2098
+Galápagos,Tanquero,9
+Galápagos,Tráiler,7
+Galápagos,Volqueta,14
+Galápagos,Otra Clase,12
+Guayas,Automóvil,198656
+Guayas,Autobús,4356
+Guayas,Camión,26662
+Guayas,Camioneta,83914
+Guayas,Furgoneta,21155
+Guayas,SUV,143004
+Guayas,Motocicleta,273468
+Guayas,Tanquero,680
+Guayas,Tráiler,4864
+Guayas,Volqueta,2283
+Guayas,Otra Clase,2705
+Imbabura,Automóvil,24746
+Imbabura,Autobús,1195
+Imbabura,Camión,3828
+Imbabura,Camioneta,13731
+Imbabura,Furgoneta,1626
+Imbabura,SUV,20252
+Imbabura,Motocicleta,17711
+Imbabura,Tanquero,46
+Imbabura,Tráiler,325
+Imbabura,Volqueta,343
+Imbabura,Otra Clase,214
+Loja,Automóvil,23029
+Loja,Autobús,880
+Loja,Camión,4246
+Loja,Camioneta,17392
+Loja,Furgoneta,872
+Loja,SUV,18502
+Loja,Motocicleta,18531
+Loja,Tanquero,62
+Loja,Tráiler,279
+Loja,Volqueta,503
+Loja,Otra Clase,235
+Los Ríos,Automóvil,22427
+Los Ríos,Autobús,1306
+Los Ríos,Camión,6115
+Los Ríos,Camioneta,24297
+Los Ríos,Furgoneta,1906
+Los Ríos,SUV,14928
+Los Ríos,Motocicleta,103067
+Los Ríos,Tanquero,58
+Los Ríos,Tráiler,607
+Los Ríos,Volqueta,436
+Los Ríos,Otra Clase,267
+Manabí,Automóvil,70350
+Manabí,Autobús,2061
+Manabí,Camión,8206
+Manabí,Camioneta,48906
+Manabí,Furgoneta,4079
+Manabí,SUV,40700
+Manabí,Motocicleta,149885
+Manabí,Tanquero,444
+Manabí,Tráiler,1154
+Manabí,Volqueta,1351
+Manabí,Otra Clase,726
+Morona Santiago,Automóvil,3695
+Morona Santiago,Autobús,279
+Morona Santiago,Camión,1250
+Morona Santiago,Camioneta,4681
+Morona Santiago,Furgoneta,185
+Morona Santiago,SUV,3757
+Morona Santiago,Motocicleta,6253
+Morona Santiago,Tanquero,20
+Morona Santiago,Tráiler,69
+Morona Santiago,Volqueta,317
+Morona Santiago,Otra Clase,86
+Napo,Automóvil,2634
+Napo,Autobús,178
+Napo,Camión,625
+Napo,Camioneta,2708
+Napo,Furgoneta,174
+Napo,SUV,2400
+Napo,Motocicleta,6115
+Napo,Tanquero,15
+Napo,Tráiler,64
+Napo,Volqueta,119
+Napo,Otra Clase,57
+Orellana,Automóvil,3562
+Orellana,Autobús,297
+Orellana,Camión,1529
+Orellana,Camioneta,5022
+Orellana,Furgoneta,253
+Orellana,SUV,3669
+Orellana,Motocicleta,19692
+Orellana,Tanquero,86
+Orellana,Tráiler,549
+Orellana,Volqueta,311
+Orellana,Otra Clase,149
+Pastaza,Automóvil,4935
+Pastaza,Autobús,254
+Pastaza,Camión,850
+Pastaza,Camioneta,3166
+Pastaza,Furgoneta,336
+Pastaza,SUV,3555
+Pastaza,Motocicleta,5842
+Pastaza,Tanquero,31
+Pastaza,Tráiler,52
+Pastaza,Volqueta,210
+Pastaza,Otra Clase,99
+Pichincha,Automóvil,213388
+Pichincha,Autobús,7220
+Pichincha,Camión,28736
+Pichincha,Camioneta,96413
+Pichincha,Furgoneta,16311
+Pichincha,SUV,210843
+Pichincha,Motocicleta,107434
+Pichincha,Tanquero,604
+Pichincha,Tráiler,4059
+Pichincha,Volqueta,2261
+Pichincha,Otra Clase,2538
+Santa Elena,Automóvil,11651
+Santa Elena,Autobús,517
+Santa Elena,Camión,1498
+Santa Elena,Camioneta,4828
+Santa Elena,Furgoneta,907
+Santa Elena,SUV,5796
+Santa Elena,Motocicleta,14924
+Santa Elena,Tanquero,106
+Santa Elena,Tráiler,110
+Santa Elena,Volqueta,113
+Santa Elena,Otra Clase,91
+Santo Domingo de los Tsáchilas,Automóvil,19428
+Santo Domingo de los Tsáchilas,Autobús,1023
+Santo Domingo de los Tsáchilas,Camión,5749
+Santo Domingo de los Tsáchilas,Camioneta,17919
+Santo Domingo de los Tsáchilas,Furgoneta,1487
+Santo Domingo de los Tsáchilas,SUV,17035
+Santo Domingo de los Tsáchilas,Motocicleta,53035
+Santo Domingo de los Tsáchilas,Tanquero,120
+Santo Domingo de los Tsáchilas,Tráiler,455
+Santo Domingo de los Tsáchilas,Volqueta,456
+Santo Domingo de los Tsáchilas,Otra Clase,359
+Sucumbíos,Automóvil,5375
+Sucumbíos,Autobús,437
+Sucumbíos,Camión,2189
+Sucumbíos,Camioneta,7321
+Sucumbíos,Furgoneta,518
+Sucumbíos,SUV,4872
+Sucumbíos,Motocicleta,28787
+Sucumbíos,Tanquero,93
+Sucumbíos,Tráiler,669
+Sucumbíos,Volqueta,433
+Sucumbíos,Otra Clase,156
+Tungurahua,Automóvil,46258
+Tungurahua,Autobús,1924
+Tungurahua,Camión,8324
+Tungurahua,Camioneta,32124
+Tungurahua,Furgoneta,2435
+Tungurahua,SUV,26450
+Tungurahua,Motocicleta,16286
+Tungurahua,Tanquero,148
+Tungurahua,Tráiler,590
+Tungurahua,Volqueta,459
+Tungurahua,Otra Clase,332
+Zamora Chinchipe,Automóvil,4396
+Zamora Chinchipe,Autobús,222
+Zamora Chinchipe,Camión,1588
+Zamora Chinchipe,Camioneta,5111
+Zamora Chinchipe,Furgoneta,210
+Zamora Chinchipe,SUV,3640
+Zamora Chinchipe,Motocicleta,6620
+Zamora Chinchipe,Tanquero,40
+Zamora Chinchipe,Tráiler,603
+Zamora Chinchipe,Volqueta,787
+Zamora Chinchipe,Otra Clase,292

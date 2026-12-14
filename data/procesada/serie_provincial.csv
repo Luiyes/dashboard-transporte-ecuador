@@ -1,0 +1,625 @@
+anio,provincia,vehiculos
+2000,Azuay,46652
+2001,Azuay,48730
+2002,Azuay,52226
+2003,Azuay,58531
+2004,Azuay,63069
+2005,Azuay,71172
+2006,Azuay,80084
+2007,Azuay,73405
+2008,Azuay,76638
+2009,Azuay,63472
+2010,Azuay,87815
+2011,Azuay,92319
+2012,Azuay,95944
+2013,Azuay,99972
+2014,Azuay,105178
+2015,Azuay,124069
+2016,Azuay,120331
+2017,Azuay,141848
+2018,Azuay,154697
+2019,Azuay,145729
+2020,Azuay,152676
+2021,Azuay,163598
+2022,Azuay,185674
+2023,Azuay,131263
+2024,Azuay,165185
+2025,Azuay,200828
+2000,Bolívar,3515
+2001,Bolívar,3638
+2002,Bolívar,3802
+2003,Bolívar,4463
+2004,Bolívar,5260
+2005,Bolívar,5607
+2006,Bolívar,6246
+2007,Bolívar,6060
+2008,Bolívar,6730
+2009,Bolívar,6960
+2010,Bolívar,9727
+2011,Bolívar,13661
+2012,Bolívar,13521
+2013,Bolívar,13173
+2014,Bolívar,15277
+2015,Bolívar,18666
+2016,Bolívar,18750
+2017,Bolívar,24906
+2018,Bolívar,25796
+2019,Bolívar,23108
+2020,Bolívar,26687
+2021,Bolívar,29175
+2022,Bolívar,32673
+2023,Bolívar,34477
+2024,Bolívar,35174
+2025,Bolívar,40330
+2000,Carchi,11562
+2001,Carchi,9602
+2002,Carchi,8660
+2003,Carchi,9356
+2004,Carchi,9504
+2005,Carchi,10290
+2006,Carchi,11251
+2007,Carchi,11178
+2008,Carchi,11442
+2009,Carchi,10894
+2010,Carchi,15545
+2011,Carchi,17836
+2012,Carchi,17630
+2013,Carchi,19319
+2014,Carchi,20930
+2015,Carchi,21088
+2016,Carchi,20232
+2017,Carchi,23093
+2018,Carchi,23666
+2019,Carchi,20322
+2020,Carchi,22596
+2021,Carchi,23573
+2022,Carchi,25828
+2023,Carchi,26688
+2024,Carchi,27692
+2025,Carchi,29237
+2000,Cañar,13521
+2001,Cañar,13904
+2002,Cañar,15374
+2003,Cañar,16202
+2004,Cañar,17079
+2005,Cañar,15235
+2006,Cañar,22266
+2007,Cañar,17174
+2008,Cañar,18100
+2009,Cañar,20832
+2010,Cañar,30482
+2011,Cañar,33760
+2012,Cañar,35295
+2013,Cañar,40218
+2014,Cañar,44488
+2015,Cañar,34968
+2016,Cañar,35921
+2017,Cañar,40610
+2018,Cañar,44620
+2019,Cañar,39545
+2020,Cañar,43084
+2021,Cañar,45347
+2022,Cañar,50153
+2023,Cañar,50225
+2024,Cañar,50632
+2025,Cañar,56658
+2000,Chimborazo,15703
+2001,Chimborazo,16310
+2002,Chimborazo,17341
+2003,Chimborazo,20429
+2004,Chimborazo,20823
+2005,Chimborazo,22155
+2006,Chimborazo,22942
+2007,Chimborazo,21611
+2008,Chimborazo,22804
+2009,Chimborazo,24382
+2010,Chimborazo,33731
+2011,Chimborazo,38701
+2012,Chimborazo,40080
+2013,Chimborazo,43540
+2014,Chimborazo,47064
+2015,Chimborazo,59638
+2016,Chimborazo,52069
+2017,Chimborazo,62404
+2018,Chimborazo,68074
+2019,Chimborazo,69578
+2020,Chimborazo,71703
+2021,Chimborazo,77993
+2022,Chimborazo,85135
+2023,Chimborazo,91213
+2024,Chimborazo,92575
+2025,Chimborazo,98421
+2000,Cotopaxi,13332
+2001,Cotopaxi,13510
+2002,Cotopaxi,14708
+2003,Cotopaxi,18130
+2004,Cotopaxi,20051
+2005,Cotopaxi,21103
+2006,Cotopaxi,24705
+2007,Cotopaxi,21604
+2008,Cotopaxi,24198
+2009,Cotopaxi,24139
+2010,Cotopaxi,41698
+2011,Cotopaxi,48284
+2012,Cotopaxi,51782
+2013,Cotopaxi,55054
+2014,Cotopaxi,58810
+2015,Cotopaxi,54356
+2016,Cotopaxi,52653
+2017,Cotopaxi,67285
+2018,Cotopaxi,70996
+2019,Cotopaxi,67665
+2020,Cotopaxi,72339
+2021,Cotopaxi,76077
+2022,Cotopaxi,85682
+2023,Cotopaxi,87965
+2024,Cotopaxi,85507
+2025,Cotopaxi,86546
+2000,El Oro,18522
+2001,El Oro,18650
+2002,El Oro,19000
+2003,El Oro,20353
+2004,El Oro,24046
+2005,El Oro,24615
+2006,El Oro,31221
+2007,El Oro,25152
+2008,El Oro,27259
+2009,El Oro,28570
+2010,El Oro,45661
+2011,El Oro,61545
+2012,El Oro,63016
+2013,El Oro,73885
+2014,El Oro,85580
+2015,El Oro,89556
+2016,El Oro,92473
+2017,El Oro,105632
+2018,El Oro,116063
+2019,El Oro,112297
+2020,El Oro,114558
+2021,El Oro,119957
+2022,El Oro,137687
+2023,El Oro,145016
+2024,El Oro,146838
+2025,El Oro,160710
+2000,Esmeraldas,5519
+2001,Esmeraldas,5362
+2002,Esmeraldas,5369
+2003,Esmeraldas,6884
+2004,Esmeraldas,7688
+2005,Esmeraldas,9182
+2006,Esmeraldas,10529
+2007,Esmeraldas,9803
+2008,Esmeraldas,10183
+2009,Esmeraldas,10939
+2010,Esmeraldas,19906
+2011,Esmeraldas,30716
+2012,Esmeraldas,35904
+2013,Esmeraldas,41643
+2014,Esmeraldas,47834
+2015,Esmeraldas,44379
+2016,Esmeraldas,42560
+2017,Esmeraldas,43305
+2018,Esmeraldas,45369
+2019,Esmeraldas,45148
+2020,Esmeraldas,51156
+2021,Esmeraldas,56539
+2022,Esmeraldas,59478
+2023,Esmeraldas,56540
+2024,Esmeraldas,57327
+2025,Esmeraldas,55837
+2000,Galápagos,203
+2001,Galápagos,373
+2002,Galápagos,397
+2003,Galápagos,529
+2004,Galápagos,708
+2005,Galápagos,531
+2006,Galápagos,834
+2007,Galápagos,730
+2008,Galápagos,673
+2009,Galápagos,528
+2010,Galápagos,992
+2011,Galápagos,1029
+2012,Galápagos,886
+2013,Galápagos,831
+2014,Galápagos,914
+2015,Galápagos,1541
+2016,Galápagos,1954
+2017,Galápagos,2616
+2018,Galápagos,2952
+2019,Galápagos,2460
+2020,Galápagos,2310
+2021,Galápagos,2295
+2022,Galápagos,3134
+2023,Galápagos,3412
+2024,Galápagos,3795
+2025,Galápagos,4019
+2000,Guayas,187602
+2001,Guayas,147731
+2002,Guayas,150330
+2003,Guayas,185917
+2004,Guayas,184001
+2005,Guayas,212709
+2006,Guayas,235737
+2007,Guayas,253003
+2008,Guayas,216180
+2009,Guayas,208102
+2010,Guayas,285281
+2011,Guayas,381191
+2012,Guayas,397603
+2013,Guayas,437049
+2014,Guayas,321354
+2015,Guayas,362857
+2016,Guayas,444637
+2017,Guayas,480977
+2018,Guayas,529603
+2019,Guayas,529908
+2020,Guayas,512592
+2021,Guayas,552569
+2022,Guayas,656885
+2023,Guayas,721488
+2024,Guayas,751906
+2025,Guayas,761747
+2000,Imbabura,12760
+2001,Imbabura,12970
+2002,Imbabura,14181
+2003,Imbabura,23329
+2004,Imbabura,22030
+2005,Imbabura,21989
+2006,Imbabura,25179
+2007,Imbabura,23997
+2008,Imbabura,25701
+2009,Imbabura,25428
+2010,Imbabura,38595
+2011,Imbabura,44550
+2012,Imbabura,44420
+2013,Imbabura,45850
+2014,Imbabura,51308
+2015,Imbabura,50246
+2016,Imbabura,47071
+2017,Imbabura,56330
+2018,Imbabura,58724
+2019,Imbabura,51637
+2020,Imbabura,58140
+2021,Imbabura,61900
+2022,Imbabura,70909
+2023,Imbabura,76336
+2024,Imbabura,76272
+2025,Imbabura,84017
+2000,Loja,13239
+2001,Loja,14745
+2002,Loja,15588
+2003,Loja,17245
+2004,Loja,19174
+2005,Loja,19844
+2006,Loja,22961
+2007,Loja,19849
+2008,Loja,21023
+2009,Loja,20563
+2010,Loja,29418
+2011,Loja,35232
+2012,Loja,36920
+2013,Loja,41549
+2014,Loja,45464
+2015,Loja,63407
+2016,Loja,53560
+2017,Loja,69399
+2018,Loja,69424
+2019,Loja,63283
+2020,Loja,66994
+2021,Loja,70757
+2022,Loja,78179
+2023,Loja,80855
+2024,Loja,77551
+2025,Loja,84531
+2000,Los Ríos,18319
+2001,Los Ríos,17517
+2002,Los Ríos,18267
+2003,Los Ríos,22681
+2004,Los Ríos,26177
+2005,Los Ríos,32911
+2006,Los Ríos,42466
+2007,Los Ríos,34932
+2008,Los Ríos,40946
+2009,Los Ríos,36133
+2010,Los Ríos,57495
+2011,Los Ríos,75385
+2012,Los Ríos,72619
+2013,Los Ríos,82555
+2014,Los Ríos,95889
+2015,Los Ríos,111259
+2016,Los Ríos,117101
+2017,Los Ríos,125183
+2018,Los Ríos,131764
+2019,Los Ríos,121206
+2020,Los Ríos,141284
+2021,Los Ríos,145508
+2022,Los Ríos,155117
+2023,Los Ríos,156634
+2024,Los Ríos,162491
+2025,Los Ríos,175414
+2000,Manabí,31111
+2001,Manabí,30881
+2002,Manabí,30004
+2003,Manabí,34763
+2004,Manabí,39198
+2005,Manabí,42355
+2006,Manabí,50861
+2007,Manabí,49238
+2008,Manabí,58217
+2009,Manabí,55169
+2010,Manabí,90530
+2011,Manabí,112757
+2012,Manabí,123125
+2013,Manabí,147746
+2014,Manabí,165783
+2015,Manabí,152231
+2016,Manabí,169292
+2017,Manabí,189512
+2018,Manabí,207420
+2019,Manabí,198801
+2020,Manabí,230504
+2021,Manabí,249742
+2022,Manabí,301986
+2023,Manabí,323965
+2024,Manabí,325288
+2025,Manabí,327862
+2000,Morona Santiago,1078
+2001,Morona Santiago,1279
+2002,Morona Santiago,1273
+2003,Morona Santiago,1523
+2004,Morona Santiago,1836
+2005,Morona Santiago,1645
+2006,Morona Santiago,2205
+2007,Morona Santiago,1643
+2008,Morona Santiago,1731
+2009,Morona Santiago,2146
+2010,Morona Santiago,4463
+2011,Morona Santiago,5964
+2012,Morona Santiago,6366
+2013,Morona Santiago,7686
+2014,Morona Santiago,9045
+2015,Morona Santiago,11305
+2016,Morona Santiago,11247
+2017,Morona Santiago,13552
+2018,Morona Santiago,14934
+2019,Morona Santiago,13907
+2020,Morona Santiago,14669
+2021,Morona Santiago,15095
+2022,Morona Santiago,17436
+2023,Morona Santiago,17714
+2024,Morona Santiago,18273
+2025,Morona Santiago,20592
+2000,Napo,990
+2001,Napo,1003
+2002,Napo,982
+2003,Napo,1643
+2004,Napo,1661
+2005,Napo,2518
+2006,Napo,2267
+2007,Napo,1827
+2008,Napo,1883
+2009,Napo,2055
+2010,Napo,3254
+2011,Napo,4521
+2012,Napo,4448
+2013,Napo,5460
+2014,Napo,6904
+2015,Napo,7558
+2016,Napo,7591
+2017,Napo,8540
+2018,Napo,9379
+2019,Napo,8895
+2020,Napo,9585
+2021,Napo,9636
+2022,Napo,12969
+2023,Napo,13395
+2024,Napo,13170
+2025,Napo,15089
+2000,Orellana,0
+2001,Orellana,895
+2002,Orellana,914
+2003,Orellana,1711
+2004,Orellana,2320
+2005,Orellana,2706
+2006,Orellana,4351
+2007,Orellana,3648
+2008,Orellana,3551
+2009,Orellana,3608
+2010,Orellana,6668
+2011,Orellana,11671
+2012,Orellana,9350
+2013,Orellana,12242
+2014,Orellana,15368
+2015,Orellana,15329
+2016,Orellana,15819
+2017,Orellana,17039
+2018,Orellana,18582
+2019,Orellana,17044
+2020,Orellana,19050
+2021,Orellana,20127
+2022,Orellana,25020
+2023,Orellana,26259
+2024,Orellana,27338
+2025,Orellana,35119
+2000,Pastaza,1506
+2001,Pastaza,1616
+2002,Pastaza,1585
+2003,Pastaza,2044
+2004,Pastaza,2432
+2005,Pastaza,2012
+2006,Pastaza,3329
+2007,Pastaza,2942
+2008,Pastaza,2623
+2009,Pastaza,2900
+2010,Pastaza,4532
+2011,Pastaza,6378
+2012,Pastaza,6983
+2013,Pastaza,8288
+2014,Pastaza,9780
+2015,Pastaza,9814
+2016,Pastaza,9487
+2017,Pastaza,10685
+2018,Pastaza,11663
+2019,Pastaza,10997
+2020,Pastaza,12039
+2021,Pastaza,12077
+2022,Pastaza,14068
+2023,Pastaza,15362
+2024,Pastaza,16041
+2025,Pastaza,19330
+2000,Pichincha,223348
+2001,Pichincha,232489
+2002,Pichincha,258172
+2003,Pichincha,229717
+2004,Pichincha,249161
+2005,Pichincha,301558
+2006,Pichincha,306007
+2007,Pichincha,290068
+2008,Pichincha,264967
+2009,Pichincha,247763
+2010,Pichincha,301960
+2011,Pichincha,320645
+2012,Pichincha,363559
+2013,Pichincha,389932
+2014,Pichincha,429537
+2015,Pichincha,492568
+2016,Pichincha,535560
+2017,Pichincha,511782
+2018,Pichincha,540827
+2019,Pichincha,521946
+2020,Pichincha,473957
+2021,Pichincha,534278
+2022,Pichincha,569095
+2023,Pichincha,684521
+2024,Pichincha,673938
+2025,Pichincha,689807
+2000,Santa Elena,0
+2001,Santa Elena,0
+2002,Santa Elena,0
+2003,Santa Elena,0
+2004,Santa Elena,0
+2005,Santa Elena,0
+2006,Santa Elena,0
+2007,Santa Elena,0
+2008,Santa Elena,4240
+2009,Santa Elena,3959
+2010,Santa Elena,7967
+2011,Santa Elena,13932
+2012,Santa Elena,13970
+2013,Santa Elena,13570
+2014,Santa Elena,18390
+2015,Santa Elena,22281
+2016,Santa Elena,24787
+2017,Santa Elena,28799
+2018,Santa Elena,30907
+2019,Santa Elena,28333
+2020,Santa Elena,32378
+2021,Santa Elena,33501
+2022,Santa Elena,39286
+2023,Santa Elena,41773
+2024,Santa Elena,40519
+2025,Santa Elena,40541
+2000,Santo Domingo de los Tsáchilas,0
+2001,Santo Domingo de los Tsáchilas,0
+2002,Santo Domingo de los Tsáchilas,0
+2003,Santo Domingo de los Tsáchilas,0
+2004,Santo Domingo de los Tsáchilas,0
+2005,Santo Domingo de los Tsáchilas,0
+2006,Santo Domingo de los Tsáchilas,0
+2007,Santo Domingo de los Tsáchilas,0
+2008,Santo Domingo de los Tsáchilas,25914
+2009,Santo Domingo de los Tsáchilas,24332
+2010,Santo Domingo de los Tsáchilas,34169
+2011,Santo Domingo de los Tsáchilas,47380
+2012,Santo Domingo de los Tsáchilas,30918
+2013,Santo Domingo de los Tsáchilas,32697
+2014,Santo Domingo de los Tsáchilas,38360
+2015,Santo Domingo de los Tsáchilas,61886
+2016,Santo Domingo de los Tsáchilas,60879
+2017,Santo Domingo de los Tsáchilas,75644
+2018,Santo Domingo de los Tsáchilas,81253
+2019,Santo Domingo de los Tsáchilas,80280
+2020,Santo Domingo de los Tsáchilas,84906
+2021,Santo Domingo de los Tsáchilas,82508
+2022,Santo Domingo de los Tsáchilas,98783
+2023,Santo Domingo de los Tsáchilas,103372
+2024,Santo Domingo de los Tsáchilas,106582
+2025,Santo Domingo de los Tsáchilas,117066
+2000,Sucumbíos,2135
+2001,Sucumbíos,1738
+2002,Sucumbíos,1572
+2003,Sucumbíos,2536
+2004,Sucumbíos,3130
+2005,Sucumbíos,3411
+2006,Sucumbíos,5264
+2007,Sucumbíos,3983
+2008,Sucumbíos,3821
+2009,Sucumbíos,5058
+2010,Sucumbíos,10860
+2011,Sucumbíos,16007
+2012,Sucumbíos,16885
+2013,Sucumbíos,21099
+2014,Sucumbíos,27561
+2015,Sucumbíos,22021
+2016,Sucumbíos,25557
+2017,Sucumbíos,26973
+2018,Sucumbíos,29725
+2019,Sucumbíos,27927
+2020,Sucumbíos,29044
+2021,Sucumbíos,31750
+2022,Sucumbíos,37455
+2023,Sucumbíos,41831
+2024,Sucumbíos,43148
+2025,Sucumbíos,50850
+2000,Tungurahua,24408
+2001,Tungurahua,27285
+2002,Tungurahua,32477
+2003,Tungurahua,44001
+2004,Tungurahua,43390
+2005,Tungurahua,42528
+2006,Tungurahua,48665
+2007,Tungurahua,46206
+2008,Tungurahua,48049
+2009,Tungurahua,42427
+2010,Tungurahua,62377
+2011,Tungurahua,69977
+2012,Tungurahua,71883
+2013,Tungurahua,80629
+2014,Tungurahua,85281
+2015,Tungurahua,87752
+2016,Tungurahua,90125
+2017,Tungurahua,102555
+2018,Tungurahua,107224
+2019,Tungurahua,101471
+2020,Tungurahua,107456
+2021,Tungurahua,109190
+2022,Tungurahua,122899
+2023,Tungurahua,130305
+2024,Tungurahua,123502
+2025,Tungurahua,135330
+2000,Zamora Chinchipe,1015
+2001,Zamora Chinchipe,953
+2002,Zamora Chinchipe,1009
+2003,Zamora Chinchipe,1189
+2004,Zamora Chinchipe,1348
+2005,Zamora Chinchipe,1590
+2006,Zamora Chinchipe,2186
+2007,Zamora Chinchipe,2144
+2008,Zamora Chinchipe,2035
+2009,Zamora Chinchipe,2029
+2010,Zamora Chinchipe,3223
+2011,Zamora Chinchipe,4582
+2012,Zamora Chinchipe,5051
+2013,Zamora Chinchipe,5610
+2014,Zamora Chinchipe,6613
+2015,Zamora Chinchipe,6593
+2016,Zamora Chinchipe,6557
+2017,Zamora Chinchipe,8595
+2018,Zamora Chinchipe,9989
+2019,Zamora Chinchipe,10473
+2020,Zamora Chinchipe,11468
+2021,Zamora Chinchipe,12661
+2022,Zamora Chinchipe,15379
+2023,Zamora Chinchipe,17755
+2024,Zamora Chinchipe,17818
+2025,Zamora Chinchipe,23509
